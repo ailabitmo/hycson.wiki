@@ -1,4 +1,4 @@
-## Main Schema.org classes that used as domain objects inside the app
+## Basic Schema.org classes that used as domain objects inside the app
 
 ## [Person](https://schema.org/Person) (Thing > Person)
 A person (alive, dead, undead, or fictional).
