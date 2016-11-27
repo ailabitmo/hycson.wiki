@@ -1,6 +1,6 @@
 ## Main Schema.org classes that used as domain objects inside the app
 
-## Person
+## [Person](https://schema.org/Person) (Thing > Person)
 A person (alive, dead, undead, or fictional).
 * **givenName (Text)** - Given name. In the U.S., the first name of a Person. This can be used along with familyName instead of the name property.
 * **familyName (Text)** - Family name. In the U.S., the last name of an Person. This can be used along with givenName instead of the name property
@@ -21,7 +21,7 @@ A person (alive, dead, undead, or fictional).
 ```
 
 ***
-## SocialMediaPosting 
+## [SocialMediaPosting ](https://schema.org/SocialMediaPosting) (Thing > CreativeWork > Article > SocialMediaPosting)
 A post to a social media platform, including blog posts, tweets, Facebook posts, etc.
 
 * **headline (Text)** - Headline of the article.
@@ -46,5 +46,13 @@ A post to a social media platform, including blog posts, tweets, Facebook posts,
     "contentUrl":"http://www.reddit.com/r/BMW/comments/1oyh6j/leaked_new_bmw_2_series.jpg
   }
 }
-
 ```
+
+***
+## [ItemList ](https://schema.org/ItemList) (Thing > Intangible > ItemList)
+A list of items of any sort—for example, Top 10 Movies About Weathermen, or Top 100 Party Songs. 
+
+* **itemListElement (ListItem or Text or Thing )** - For itemListElement values, you can use simple strings (e.g. "Peter", "Paul", "Mary"), existing entities, or use ListItem.
+Text values are best if the elements in the list are plain strings. Existing entities are best for a simple, unordered list of existing things in your data. ListItem is used with ordered lists when you want to provide additional context about the element in that list or when the same item might be in different places in different lists.
+* **itemListOrder (ItemListOrderType  or Text) - Type of ordering (e.g. Ascending, Descending, Unordered).
+* **numberOfItems (Integer)** - The number of items in an ItemList. 
