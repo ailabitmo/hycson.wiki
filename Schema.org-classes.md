@@ -54,5 +54,5 @@ A list of items of any sort—for example, Top 10 Movies About Weathermen, or To
 
 * **itemListElement (ListItem or Text or Thing )** - For itemListElement values, you can use simple strings (e.g. "Peter", "Paul", "Mary"), existing entities, or use ListItem.
 Text values are best if the elements in the list are plain strings. Existing entities are best for a simple, unordered list of existing things in your data. ListItem is used with ordered lists when you want to provide additional context about the element in that list or when the same item might be in different places in different lists.
-* **itemListOrder (ItemListOrderType  or Text) - Type of ordering (e.g. Ascending, Descending, Unordered).
+* **itemListOrder (ItemListOrderType  or Text)** - Type of ordering (e.g. Ascending, Descending, Unordered).
 * **numberOfItems (Integer)** - The number of items in an ItemList. 
